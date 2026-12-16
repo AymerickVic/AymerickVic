@@ -1,0 +1,32 @@
+# Compte les labs du dépôt ccna-labs et met à jour la ligne OSPF de la console.
+name: Console CCNA
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Compter les labs
+        id: labs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(gh api repos/${{ github.repository_owner }}/ccna-labs/contents/labs \
+            --jq '[.[] | select(.type == "dir" and (.name | startswith("_") | not))] | length')
+          echo "Labs trouvés : $n"
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+      - name: Regénérer la console
+        run: python3 scripts/console.py assets/console.svg "${{ steps.labs.outputs.n }}"
+      - name: Commit si la console a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/console.svg
+          if git commit -m "console : ${{ steps.labs.outputs.n }} labs CCNA"; then
+            git push
+          fi

@@ -1,65 +1,38 @@
 <div align="center">
 
-<img src="assets/terminal-header.svg" width="820" alt="Aymerick Victoire — Sysadmin vers Security Engineer" />
+<img src="assets/console.svg" width="860" alt="Console Cisco. show version : Aymerick Victoire, technicien support N2/N3 et réseau, Montréal. show ip route : helpdesk et admin système et réseau connectés, CCNA en cours, route par défaut vers la sécurité offensive." />
 
 </div>
 
----
+J'ai commencé au helpdesk, puis j'ai fait de l'administration système et réseau en alternance. Je vis à Montréal depuis octobre 2026. Je prépare le CCNA et je cherche un poste en réseau. Ensuite, je veux aller vers la sécurité offensive.
 
-## À propos
+Je ne suis pas développeur. J'écris un script quand une tâche revient trop souvent. La plupart des dépôts ci-dessous viennent de là.
 
-Sysadmin et réseau depuis plus de trois ans (114 postes sur 4 sites : GLPI, Intune, Entra ID), en transition vers un poste de Security Engineer, direction Montréal.
+### Projets
 
-Côté sécurité je travaille sur Azure Security, Microsoft Sentinel, Defender XDR, KQL et Terraform, avec un lab SOC complet déployable en Terraform. Mon homelab tourne sous Ansible et mes tâches Active Directory passent par PowerShell.
+- [ccna-labs](https://github.com/AymerickVic/ccna-labs) : mes labs Packet Tracer pour le CCNA, avec les configurations et les sorties `show` qui prouvent le résultat. Le compteur de la console vient de là.
+- [glpi-relance](https://github.com/AymerickVic/glpi-relance) : plugin pour GLPI 11. Il pose au demandeur la question qui manque, avant que le technicien ouvre le ticket. L'idée vient du helpdesk.
+- [m365-license-onedrive-waste-finder](https://github.com/AymerickVic/m365-license-onedrive-waste-finder) : audit PowerShell en lecture seule. Il trouve les licences encore payées pour des comptes désactivés.
+- [awesome-intunetools](https://github.com/AymerickVic/awesome-intunetools) : annuaire de 122 outils communautaires pour les administrateurs Intune.
+- [ansible-homelab](https://github.com/AymerickVic/ansible-homelab) : playbooks Ansible pour mon homelab.
+- [dotfiles](https://github.com/AymerickVic/dotfiles) : mon poste de travail, avec Ghostty, Neovim et lazygit.
+- [plane-alert](https://github.com/AymerickVic/plane-alert) : petite app macOS. Un avion traverse l'écran 5 minutes avant chaque réunion du Calendrier.
 
-Certifications : SC-300 (Identity &amp; Access Administrator) le 17 septembre 2026, puis AZ-104, SC-500 (Cloud &amp; AI Security Engineer) et SC-200.
+### Outils
 
----
+Linux, Packet Tracer, Wireshark, Active Directory, Ansible, PowerShell, GLPI.
 
-## Stack
+<details>
+<summary>English</summary>
 
-<div align="center">
+<br>
 
-![Azure Security](https://img.shields.io/badge/Azure_Security-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Entra_ID-5E5CE6?style=for-the-badge&logo=microsoft&logoColor=white)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Defender XDR](https://img.shields.io/badge/Defender_XDR-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-2C5898?style=for-the-badge&logo=azuredataexplorer&logoColor=white)
+I started on a helpdesk, then worked as a system and network administrator in a work-study program. I have lived in Montréal since October 2026. I am studying for the CCNA and looking for a network role. Later, I want to move into offensive security.
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+I am not a developer. I write a script when a task comes back too often, and most of the repositories above started that way.
 
-</div>
+- [ccna-labs](https://github.com/AymerickVic/ccna-labs): my Packet Tracer labs for the CCNA, with configs and `show` outputs as proof.
+- [glpi-relance](https://github.com/AymerickVic/glpi-relance): GLPI 11 plugin. It asks the requester the missing question before a technician opens the ticket.
+- [m365-license-onedrive-waste-finder](https://github.com/AymerickVic/m365-license-onedrive-waste-finder): read-only PowerShell audit that finds licenses still paid for disabled accounts.
 
----
-
-## Projets
-
-| Projet | Description | Stack |
-| --- | --- | --- |
-| [soc-quest](https://github.com/AymerickVic/soc-quest) | Parcours Security Engineer — Azure Security, KQL, Sentinel, Terraform, Entra ID | ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?logo=powershell&logoColor=white) |
-| [sysadmin-toolkit](https://github.com/AymerickVic/sysadmin-toolkit) | Scripts PowerShell AD, playbooks Ansible et docs infra issus d'un lab réel | ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?logo=powershell&logoColor=white) ![Ansible](https://img.shields.io/badge/-Ansible-EE0000?logo=ansible&logoColor=white) |
-| [entra-bulk-users](https://github.com/AymerickVic/entra-bulk-users) | Création en masse d'utilisateurs Entra ID depuis un CSV via Microsoft Graph | ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?logo=powershell&logoColor=white) |
-| [ansible-homelab](https://github.com/AymerickVic/ansible-homelab) | Playbooks Ansible pour la gestion automatisée d'un homelab | ![Ansible](https://img.shields.io/badge/-Ansible-EE0000?logo=ansible&logoColor=white) |
-| [plane-alert](https://github.com/AymerickVic/plane-alert) | App macOS : une banderole passe 5 min avant chaque événement Calendrier | ![Swift](https://img.shields.io/badge/-Swift-F05138?logo=swift&logoColor=white) |
-
----
-
-## Activité
-
-<div align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="calendrier de contributions en 3D" width="100%" />
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AymerickVic/AymerickVic/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AymerickVic/AymerickVic/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/AymerickVic/AymerickVic/output/github-snake.svg" />
-</picture>
-
-</div>
+</details>
